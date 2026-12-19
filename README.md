@@ -42,10 +42,10 @@ by hand, in Excel:
 | **AI covenant extraction** | Reads the credit agreement and pulls out every covenant, limit, test date and definition, each linked to its source page |
 | **Human approval gate** | An analyst reviews and approves every extracted term; approving is a separate permission from editing |
 | **Independent recalculation** | Recalculates every covenant each quarter with exact arithmetic, on the agreement's own definitions |
-| **Page-level traceability** | Every figure traces back to the document and page it came from |
+| **Page-level traceability** | Click any figure to open the exact page it came from |
 | **Excel backtest workbook** | The full calculation downloads as a workbook, so analysts can check every number in Excel |
 | **Day-one covenant history** | Rebuilds past quarters from earlier compliance certificates, so trends are available from the first week |
-| **Amendments and waivers** | Tracks every change to an agreement, so the covenant on screen is always the one in force, with its full history |
+| **Amendments and waivers** | When an agreement is renegotiated, the new terms apply from their date and the old ones stay on record. Waivers are logged against the test they cover |
 
 **Forecasting and risk**
 
