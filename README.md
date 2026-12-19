@@ -87,14 +87,51 @@ by hand, in Excel:
 
 ---
 
-## Who it's for
+## Where we start, and where we're going
 
-Small and mid-sized private credit funds in the UK and Europe, roughly £50m to
-£500m, with 15 to 80 loans. Large enough to have a real covenant problem, and
-smaller than the firms the enterprise suites are built for.
+**We start with small and mid-sized private credit funds** in the UK and
+Europe, roughly £50m to £500m, with 15 to 80 loans. It's a deliberate first
+market:
+
+- **The need is sharpest there.** These funds have a real covenant workload and
+  are still running it in spreadsheets.
+- **They decide quickly.** The person who feels the problem is close to the
+  person who signs, so we can win customers and learn fast.
+- **Nothing has to be replaced.** QuarterMark slots in beside Excel, with no
+  legacy system to migrate.
+
+**Then we move up to larger funds.** Every fund we serve adds proof, references
+and depth. Larger managers need the same engine with more around it: enterprise
+security certification, single sign-on, integrations with their existing
+systems, and support for many funds and strategies in one place. The product is
+designed to scale that way from the start, with each client's data kept
+separate and no dependence on a single cloud provider.
 
 ---
 
+## The bigger plan: one platform for the whole life of a loan
+
+Covenant monitoring is where QuarterMark begins. The aim is a complete platform
+for private credit, from the first look at a borrower to the day the loan is
+repaid, built on one record of each loan.
+
+| Stage of the loan | Module | Status |
+|---|---|---|
+| Before lending | **Underwriting and due diligence**: assess a new borrower with the same document engine and industry data | Planned |
+| Loan agreed | **Portfolio**: borrowers, facilities and loan terms in one structured record | In build |
+| During the loan | **Covenant monitoring, forecasting and early warning** | In build |
+| During the loan | **Servicing**: payment schedules, interest and drawdowns | Planned |
+| During the loan | **Valuation**: mark each position and evidence the mark | Planned |
+| Throughout | **Reporting**: monitoring notes, investor and regulatory reports | In build |
+| Fund level | **Fund accounting**: capital accounts, allocations and NAV | Planned |
+| Loan repaid | A complete, auditable history of the loan from start to finish | Planned |
+
+Each module reuses what the earlier ones already know. The figures checked at
+due diligence become the baseline for monitoring, and every approved number
+feeds reporting. That shared record is what makes it a platform, and it grows
+more valuable to a fund with every module it adopts.
+
+---
 ## Technology
 
 | Layer | Choice |
@@ -113,7 +150,7 @@ Built test-first, with each client's data kept separate and a full audit trail.
 ## Status
 
 Early development. The design system, permission model and automated test
-pipeline are in place, and the MVP is being built.
+pipeline are in place, and the covenant monitoring MVP is being built first.
 
 ---
 
