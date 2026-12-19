@@ -33,28 +33,47 @@ by hand, in Excel:
 
 ---
 
-## What QuarterMark does
+## Features
 
-1. **Reads the agreement.** AI extracts each covenant, its limits, its test dates
-   and the agreement's own definitions. Every item links to the page it came
-   from, and an analyst reviews and approves it.
-2. **Checks every quarter.** Each covenant is recalculated with exact arithmetic,
-   and every figure traces back to its source page.
-3. **Shows its working in Excel.** The full calculation downloads as a workbook
-   the analyst can check in the tool they already use.
-4. **Looks ahead.** Headroom trends and breach forecasts, so a fund sees a
-   problem coming while there is still time to act.
-5. **Compares with the industry.** Each borrower is set against UK companies in
-   its own industry, using public data.
-6. **Watches between quarters.** Public records are monitored daily, and warnings
-   arrive as one alert per borrower.
-7. **Answers questions across the whole book.** *"If profits fall 10%, who
-   breaches?"*
-8. **Reports.** Monitoring notes and investor evidence, built from figures that
-   have already been approved.
+**Covenant monitoring**
+
+| Feature | What it does |
+|---|---|
+| **AI covenant extraction** | Reads the credit agreement and pulls out every covenant, limit, test date and definition, each linked to its source page |
+| **Human approval gate** | An analyst reviews and approves every extracted term; approving is a separate permission from editing |
+| **Independent recalculation** | Recalculates every covenant each quarter with exact arithmetic, on the agreement's own definitions |
+| **Page-level traceability** | Every figure traces back to the document and page it came from |
+| **Excel backtest workbook** | The full calculation downloads as a workbook, so analysts can check every number in Excel |
+| **Day-one covenant history** | Rebuilds past quarters from earlier compliance certificates, so trends are available from the first week |
+| **Amendments and waivers** | Tracks every change to an agreement, so the covenant on screen is always the one in force, with its full history |
+
+**Forecasting and risk**
+
+| Feature | What it does |
+|---|---|
+| **Breach forecasting** | Shows how close each borrower is to a breach and when it could happen, while there is still time to act |
+| **Headroom and step-down tracking** | Tracks headroom over time and flags when a covenant limit is due to tighten |
+| **Equity cure sizing** | Estimates what it would take to put a breached covenant right |
+| **Industry benchmarking** | Compares each borrower with UK companies in its own industry, using public data |
+| **Portfolio stress testing** | *"If profits fall 10%, who breaches?"* answered across the whole loan book, in plain English |
+
+**Early warning**
+
+| Feature | What it does |
+|---|---|
+| **Public-record monitoring** | Watches Companies House and The Gazette daily for new charges, director changes, overdue accounts and insolvency notices |
+| **Combined borrower alerts** | One alert per borrower that brings every warning sign together, each linked to its source |
+
+**Workflow and reporting**
+
+| Feature | What it does |
+|---|---|
+| **Borrower chasing** | A reporting calendar with automatic reminders when a borrower's documents are due or late |
+| **Quarterly monitoring notes** | Drafts each borrower's quarterly note from approved figures, for the analyst to edit and sign off |
+| **Investor evidence pack** | One-click proof for investors of every covenant tested, who approved it and when |
+| **Full audit trail** | A permanent record of every approval, figure and version |
 
 ---
-
 ## Principles
 
 - **A human approves every number.** The promise is "we automate most, track
