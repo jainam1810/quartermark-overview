@@ -1,16 +1,17 @@
 # QuarterMark
 
+> **The source code is private.** QuarterMark is a commercial product in active
+> development, so its codebase and research are kept in a private repository.
+> This page describes what the product does. I'm happy to walk through the
+> architecture and code in a conversation or interview: reach me through my
+> [LinkedIn profile](https://www.linkedin.com/in/jainamvaria/) or by email at
+> [jainamvaria1010@gmail.com](mailto:jainamvaria1010@gmail.com).
+
 **Covenant intelligence for private credit funds.**
 
 QuarterMark reads a fund's loan agreements, recalculates every covenant from the
 borrower's own financial statements, compares each borrower with its industry,
 and warns the fund before a borrower breaches.
-
-> **The source code is private.** QuarterMark is a commercial product in active
-> development, so its codebase and research are kept in a private repository.
-> This page describes what the product does. I'm happy to walk through the
-> architecture and code in a conversation or interview: reach me through my
-> [GitHub profile](https://github.com/jainam1810).
 
 ---
 
